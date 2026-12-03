@@ -1,7 +1,7 @@
 # Vacuula Setup Wizard
 
 Goals for this is to:
-1. Look good 
+1. Look good
 2. Unify installation for all supported neatos
 3. Work on mac, windows, any resonable linux distro
 4. Easy localisation
